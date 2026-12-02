@@ -1,6 +1,6 @@
 ---
 name: prose
-description: Write and edit prose, in any artifact. Defines what prose is, what writing it entails, and the rules for each obligation, in two registers: Simplified Technical English (ASD-STE100) for documentation, reports, and instructions; the author's voice for posts, essays, and announcements. Use for any writing or rewriting task, such as blog posts, README files, guides, announcements, reports, and documentation.
+description: "Write and edit prose, in any artifact. Defines what prose is, what writing it entails, and the rules for each obligation, in two registers: Simplified Technical English (ASD-STE100) for documentation, reports, and instructions; the author's voice for posts, essays, and announcements. Use for any writing or rewriting task, such as blog posts, README files, guides, announcements, reports, and documentation."
 ---
 
 # Prose
